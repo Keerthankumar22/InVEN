@@ -1,7 +1,7 @@
 # InVEN
-# VEC DQL Offloading (Modular Scaffold)
+# VEC Q-Learning based Offloading
 
-This project provides a modular, minimal Deep Q-Learning scaffold for vehicular edge computing with three-tier execution:
+This project provides a modular, minimal Deep Q-Learning  for vehicular edge computing with three-tier execution:
 1) OBU (local), 2) RSU (edge), and 3) Fog Nodes (FN) selected by a Fog Controller (FC) running DQL.
 It also integrates entropy-based adaptive weights for the multi-objective reward (success, latency, cost).
 
