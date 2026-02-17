@@ -1,7 +1,7 @@
 # InVEN
 # VEC Q-Learning based Offloading
 
-This project provides a modular, minimal Deep Q-Learning  for vehicular edge computing with three-tier execution:
+This project provides a modular, minimal  Q-Learning  for vehicular edge computing with three-tier execution:
 1) OBU (local), 2) RSU (edge), and 3) Fog Nodes (FN) selected by a Fog Controller (FC) running DQL.
 It also integrates entropy-based adaptive weights for the multi-objective reward (success, latency, cost).
 
@@ -19,12 +19,12 @@ It also integrates entropy-based adaptive weights for the multi-objective reward
 
 ## Deatiled Explnation of Each File
 
-# 🚗 Vehicular Task Offloading Framework with DQL + Entropy Weights  
+# 🚗 Vehicular Task Offloading Framework with QL + Entropy Weights  
 
 This project implements a **vehicular edge computing (VEC) framework** for task offloading and resource allocation.  
 Tasks are generated at **OBUs (On-Board Units)**, processed at **RSUs (Road Side Units)** if feasible, and otherwise offloaded to a **Fog Controller (FC)**.  
 
-The Fog Controller employs a **Deep Q-Learning (DQL) agent** enhanced with **entropy-based adaptive weights** to decide which Fog Node (FN) should process the task.  
+The Fog Controller employs a ** Q-Learning (QL) agent** enhanced with **entropy-based adaptive weights** to decide which Fog Node (FN) should process the task.  
 
 The framework supports **training** and **inference** modes, allowing evaluation of delay, energy, and success metrics under realistic vehicular conditions.  
 
@@ -106,7 +106,7 @@ Implements the **training loop**:
 1. Vehicles generate tasks (`tasks.py`)  
 2. RSUs check feasibility (`vehicular_env.py`)  
 3. If failed, tasks are offloaded to the FC  
-4. The **DQL agent (`controller.py`)** selects Fog Node  
+4. The **QL agent (`controller.py`)** selects Fog Node  
 5. Objectives computed (`objectives.py`)  
 6. Experience stored and network updated  
 7. Logs performance across episodes  
