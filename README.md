@@ -1,5 +1,5 @@
 # InVEN
-# VEC Q-Learning based Offloading
+# InVeN:Intelligent Mobility Aware Task Offloading and Resource Allocation in Vehicular Edge Network Using Q-Learning
 
 This project provides a modular, minimal  Q-Learning  for vehicular edge computing with three-tier execution:
 1) OBU (local), 2) RSU (edge), and 3) Fog Nodes (FN) selected by a Fog Controller (FC) running DQL.
